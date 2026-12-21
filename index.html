@@ -1201,7 +1201,7 @@
       posQr = new Html5Qrcode('pos-reader');
       posQr.start(
         { facingMode: 'environment' },
-        { fps: 12, qrbox: { width: 240, height: 140 } },
+        { fps: 12, qrbox: { width: 300, height: 300 }, fps: 30,
         (decodedText) => onPosBarcodeScanned(decodedText),
         () => {}
       ).then(() => {
@@ -1716,7 +1716,7 @@
       prodQr = new Html5Qrcode('prod-reader');
       prodQr.start(
         { facingMode: 'environment' },
-        { fps: 12, qrbox: { width: 220, height: 120 } },
+        { fps: 12, qrbox: { width: 300, height: 300 }, fps: 30 },
         (decodedText) => {
           playBeep();
           document.getElementById('prod-code').value = decodedText.trim();
