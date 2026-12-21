@@ -166,7 +166,7 @@
     <div class="bg-white dark:bg-slate-900 w-full max-w-md rounded-3xl shadow-2xl overflow-hidden border border-white/20 animate-pop my-auto">
       <div class="bg-brand-600 text-white p-6 text-center relative">
         <div class="w-16 h-16 bg-white/20 rounded-2xl flex items-center justify-center mx-auto mb-3 text-3xl shadow-inner">🛒</div>
-        <h1 class="text-xl sm:text-2xl font-extrabold leading-tight">Supermarket Simulator</h1>
+        <h1 class="text-xl sm:text-2xl font-extrabold leading-tight">kasir Simulator</h1>
         <p class="abid-badge text-yellow-300 text-base sm:text-lg mt-1">by Abid miftah</p>
         <p class="text-blue-100 text-xs mt-2">Aplikasi Kasir Modern & Cepat untuk HP & Laptop</p>
       </div>
@@ -1185,7 +1185,7 @@
       showToast('Anda telah keluar dari akun.', 'info');
     }
 
-    // ---------- POS SCANNER + 5-SECOND SAME-BARCODE COOLDOWN ----------
+    // ---------- POS SCANNER + 3-SECOND SAME-BARCODE COOLDOWN ----------
     function togglePosScanner() {
       if (isPosCamOn) stopPosScanner();
       else startPosScanner();
@@ -1239,9 +1239,9 @@
     }
 
     function startCooldownTimer(barcode) {
-      cooldownMap[barcode] = Date.now() + 5000;
+      cooldownMap[barcode] = Date.now() + 3000;
       activeCooldownBarcode = barcode;
-      setCooldownStatusUI(true, 5);
+      setCooldownStatusUI(true, 3);
 
       if (cooldownInterval) clearInterval(cooldownInterval);
       cooldownInterval = setInterval(() => {
