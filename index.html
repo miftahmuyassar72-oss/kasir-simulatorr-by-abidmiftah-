@@ -331,7 +331,7 @@
 
             <!-- 5-Second Cooldown Status Bar -->
             <div id="scan-status-box" class="mt-2.5 p-3 rounded-xl bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-200 dark:border-emerald-800 text-emerald-800 dark:text-emerald-300 font-bold text-xs sm:text-sm text-center transition-all">
-              ✅ SIAP SCAN - Jeda 5 detik untuk barcode yang sama
+              ✅ SIAP SCAN - Jeda 3 detik untuk barcode yang sama
             </div>
 
             <!-- Manual Barcode Input -->
@@ -1234,7 +1234,7 @@
         box.textContent = `⏳ Tunggu ${secs} detik... Barcode yang sama belum bisa di-scan lagi`;
       } else {
         box.className = 'mt-2.5 p-3 rounded-xl bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-200 dark:border-emerald-800 text-emerald-800 dark:text-emerald-300 font-bold text-xs sm:text-sm text-center transition-all';
-        box.textContent = '✅ SIAP SCAN - Jeda 5 detik untuk barcode yang sama';
+        box.textContent = '✅ SIAP SCAN - Jeda 3 detik untuk barcode yang sama';
       }
     }
 
@@ -1584,7 +1584,7 @@
           <div style="text-align:center;">
             ${logoHtml}
             <div style="font-size:1.2em;font-weight:900;">${storeName}</div>
-            <div style="font-size:0.85em;font-weight:bold;">Supermarket Simulator - by Abid miftah</div>
+            <div style="font-size:0.85em;font-weight:bold;">kasir Simulator - by Abid miftah</div>
             <div>${settings.storeAddr || ''}</div>
             <div>HP: ${settings.storePhone || ''}</div>
           </div>
@@ -1610,7 +1610,6 @@
           <div class="receipt-divider"></div>
           <div style="text-align:center;margin-top:4px;">
             <div>${settings.storeFooter || 'Terima Kasih!'}</div>
-            <div style="font-weight:900;margin-top:3px;">by Abid miftah</div>
           </div>
         </div>`;
     }
